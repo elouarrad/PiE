@@ -1,8 +1,11 @@
 {
-  "name": "jugnumusic",
+  "name": "PiE",
   "version": "3.0.0",
   "description": "best music bot with op filters",
-
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
   "keywords": [
     "music-bot",
     "music-player",
